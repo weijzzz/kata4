@@ -9,8 +9,8 @@ public class Main {
 
     public static void main(String[] args) {
         OrderService service = new OrderService(new MemoryOrderStore());
-        service.add("Leche", 12);
-        service.add("Arroz", 5);
+        service.add("Pan", 20);
+        service.add("Huevos", 8);
         new OrderWebService(service).start(PORT);
         System.out.println("Servicio disponible en http://localhost:" + PORT + "/pedidos");
     }

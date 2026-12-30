@@ -34,10 +34,10 @@ Con el servicio en marcha, desde la raíz del proyecto. En PowerShell hay que es
 
 ```
 curl -i http://localhost:7070/pedidos
-200 [{"id":1,"product":"Leche","quantity":12},{"id":2,"product":"Arroz","quantity":5}]
+200 [{"id":1,"product":"Pan","quantity":20},{"id":2,"product":"Huevos","quantity":8}]
 
 curl -i http://localhost:7070/pedidos/1
-200 {"id":1,"product":"Leche","quantity":12}
+200 {"id":1,"product":"Pan","quantity":20}
 
 curl -i -X POST http://localhost:7070/pedidos -H "Content-Type: application/json" -d "@data/pedido.json"
 201 {"id":3,"product":"Aceite","quantity":6}
@@ -79,6 +79,7 @@ Las 10 pruebas pasan.
 La versión final está en la rama `main`. El código de cada repetición está en una etiqueta
 con su número, como `rep1`.
 - Rep 1: versión inicial.
+- Rep 2: cambian los pedidos de ejemplo.
 
 ## Vídeo
 Pendiente.
