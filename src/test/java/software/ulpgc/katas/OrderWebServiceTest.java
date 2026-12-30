@@ -62,7 +62,7 @@ class OrderWebServiceTest {
     @Test
     void invalidOrder() throws Exception {
         assertResponse(400, "{'error': 'falta el nombre del producto'}", post("{\"quantity\": 3}"));
-        assertResponse(400, "{'error': 'la cantidad debe ser mayor que 0'}", post("{\"product\": \"Pan\", \"quantity\": 0}"));
+        assertResponse(400, "{'error': 'la cantidad debe ser al menos 1 y es 0'}", post("{\"product\": \"Pan\", \"quantity\": 0}"));
         assertResponse(404, "{'error': 'no existe el pedido 2'}", get("/pedidos/2"));
     }
 

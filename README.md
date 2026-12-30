@@ -52,7 +52,7 @@ curl -i http://localhost:7070/pedidos/abc
 400 {"error":"el id debe ser un entero"}
 
 curl -i -X POST http://localhost:7070/pedidos -H "Content-Type: application/json" -d "@data/pedido_invalido.json"
-400 {"error":"la cantidad debe ser mayor que 0"}
+400 {"error":"la cantidad debe ser al menos 1 y es 0"}
 ```
 
 Debajo de cada comando aparecen el estado y el cuerpo de la respuesta.
@@ -80,6 +80,7 @@ La versión final está en la rama `main`. El código de cada repetición está 
 con su número, como `rep1`.
 - Rep 1: versión inicial.
 - Rep 2: cambian los pedidos de ejemplo.
+- Rep 3: el mensaje de error de la cantidad indica el valor recibido.
 
 ## Vídeo
 Pendiente.

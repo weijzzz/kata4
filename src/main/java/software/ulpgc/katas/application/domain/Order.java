@@ -6,7 +6,7 @@ public record Order(int id, String product, int quantity) {
             throw new IllegalArgumentException("falta el nombre del producto");
         }
         if (quantity <= 0) {
-            throw new IllegalArgumentException("la cantidad debe ser mayor que 0");
+            throw new IllegalArgumentException("la cantidad debe ser al menos 1 y es " + quantity);
         }
     }
 }
